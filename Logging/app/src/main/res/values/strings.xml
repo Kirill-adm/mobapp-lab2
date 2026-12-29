@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Logging</string>
+    <string name="title_logging">События в приложении</string>
+    <string name="card_title_logging">Задание 2: Логирование</string>
+    <string name="card_text_logging">Введите текст, затем нажмите «Логирование Log» или «Логирование Timber». Сообщение уйдёт в Logcat через android.util.Log или библиотеку Timber.</string>
+    <string name="hint_edit_text">Введите текст</string>
+    <string name="button_log">Логирование Log</string>
+    <string name="button_timber">Логирование Timber</string>
+</resources>

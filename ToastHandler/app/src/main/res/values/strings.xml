@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ToastHandler</string>
+    <string name="button_ok">ОК</string>
+    <string name="title_toast">События в приложении</string>
+    <string name="card_title">Задание 1: Toast</string>
+    <string name="card_text">Нажмите кнопку «ОК», чтобы вызвать всплывающее уведомление Toast. Это простое сообщение, которое не требует разметки и не блокирует работу приложения.</string>
+</resources>

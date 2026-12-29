@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attributes</string>
+    <string name="title_attributes">События в приложении</string>
+    <string name="card_title_attributes">Задание 3: Атрибуты поля</string>
+    <string name="card_text_attributes">Введите текст и нажимайте кнопки, чтобы менять цвет, размер и фон поля ввода. Каждая кнопка меняет только один атрибут.</string>
+    <string name="hint_edit_text">Введите текст</string>
+    <string name="button_black">Чёрный текст</string>
+    <string name="button_red">Красный текст</string>
+    <string name="button_size_8">Размер - 8sp</string>
+    <string name="button_size_24">Размер - 24sp</string>
+    <string name="button_white">Белый фон</string>
+    <string name="button_yellow">Жёлтый фон</string>
+</resources>
